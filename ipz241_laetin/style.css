@@ -11,3 +11,18 @@ body {
     background-color: #1f4e79;
     color: white;
 }
+
+.news-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+}
+
+.news-card {
+    width: 300px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
